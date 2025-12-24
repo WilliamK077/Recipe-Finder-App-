@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crossed spoon and fork icon for Recipe Finder -->
+    <!-- Fork -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M35,25 L40,25 L40,55 C40,60 37,65 32,68 L28,68 C28,65 30,60 30,55 L30,40 L25,40 L25,30 C25,27 27,25 30,25 L35,25 Z
+                     M32,35 L32,50 M40,35 L40,50 M48,35 L48,50" />
+    <!-- Spoon -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M73,25 L68,25 L68,55 C68,60 71,65 76,68 L80,68 C80,65 78,60 78,55 L78,40 L83,40 L83,30 C83,27 81,25 78,25 L73,25 Z
+                     M75,70 C80,78 85,82 85,82" />
+</vector>

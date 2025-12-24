@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "762731486235",
+    "project_id": "wkanyensha-recipefinderapp",
+    "storage_bucket": "wkanyensha-recipefinderapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:762731486235:android:b47092dc133e0841162cbe",
+        "android_client_info": {
+          "package_name": "com.williamkanyensha.myrecipefinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCl-R1JAP85M7cpH-b_cDMiIUyPRiwkqms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
